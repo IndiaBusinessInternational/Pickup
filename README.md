@@ -1,4 +1,6 @@
-# Pickup v10.15
+# Pickup v10.19
+
+v10.19 (14 Dec 2026): Bazaar.in added to the pickup requests (first order 13 Dec; courier Delhivery). Order IDs that wrap on the label are joined.
 
 v10.15 (6 Nov 2026): new sections for JioMart (Delhivery), IBI Website (ST Courier), MyStore.in and IndiaMart; each pulls its orders from the Package Tracker.
 
